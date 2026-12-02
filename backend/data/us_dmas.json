@@ -1,0 +1,2092 @@
+[
+{
+"slug": "new-york-ny",
+"rank": 1,
+"name": "New York",
+"state": "NY",
+"principal_city": "New York",
+"lat": 40.71453,
+"lng": -74.00712,
+"timezone": "America/New_York"
+},
+{
+"slug": "los-angeles-ca",
+"rank": 2,
+"name": "Los Angeles",
+"state": "CA",
+"principal_city": "Los Angeles",
+"lat": 34.05357,
+"lng": -118.24545,
+"timezone": "America/Los_Angeles"
+},
+{
+"slug": "chicago-il",
+"rank": 3,
+"name": "Chicago",
+"state": "IL",
+"principal_city": "Chicago",
+"lat": 41.88425,
+"lng": -87.63245,
+"timezone": "America/Chicago"
+},
+{
+"slug": "dallas-fort-worth-tx",
+"rank": 4,
+"name": "Dallas–Fort Worth",
+"state": "TX",
+"principal_city": "Dallas",
+"lat": 32.77823,
+"lng": -96.7951,
+"timezone": "America/Chicago"
+},
+{
+"slug": "philadelphia-pa",
+"rank": 5,
+"name": "Philadelphia",
+"state": "PA",
+"principal_city": "Philadelphia",
+"lat": 39.95222,
+"lng": -75.16218,
+"timezone": "America/New_York"
+},
+{
+"slug": "houston-tx",
+"rank": 6,
+"name": "Houston",
+"state": "TX",
+"principal_city": "Houston",
+"lat": 29.76078,
+"lng": -95.36952,
+"timezone": "America/Chicago"
+},
+{
+"slug": "atlanta-ga",
+"rank": 7,
+"name": "Atlanta",
+"state": "GA",
+"principal_city": "Atlanta",
+"lat": 33.74831,
+"lng": -84.39111,
+"timezone": "America/New_York"
+},
+{
+"slug": "washington-dc-hagerstown-dc",
+"rank": 8,
+"name": "Washington, D.C. (Hagerstown)",
+"state": "DC",
+"principal_city": "Washington",
+"lat": 38.89037,
+"lng": -77.03196,
+"timezone": "America/New_York"
+},
+{
+"slug": "san-francisco-oakland-san-jose-ca",
+"rank": 9,
+"name": "San Francisco–Oakland–San Jose",
+"state": "CA",
+"principal_city": "San Francisco",
+"lat": 37.77702,
+"lng": -122.41956,
+"timezone": "America/Los_Angeles"
+},
+{
+"slug": "boston-manchester-ma",
+"rank": 10,
+"name": "Boston (Manchester)",
+"state": "MA",
+"principal_city": "Boston",
+"lat": 42.35866,
+"lng": -71.05674,
+"timezone": "America/New_York"
+},
+{
+"slug": "tampa-st-petersburg-sarasota-fl",
+"rank": 11,
+"name": "Tampa–St. Petersburg (Sarasota)",
+"state": "FL",
+"principal_city": "Tampa",
+"lat": 27.94653,
+"lng": -82.45927,
+"timezone": "America/New_York"
+},
+{
+"slug": "phoenix-prescott-az",
+"rank": 12,
+"name": "Phoenix (Prescott)",
+"state": "AZ",
+"principal_city": "Phoenix",
+"lat": 33.44825,
+"lng": -112.0758,
+"timezone": "America/Phoenix"
+},
+{
+"slug": "seattle-tacoma-wa",
+"rank": 13,
+"name": "Seattle–Tacoma",
+"state": "WA",
+"principal_city": "Seattle",
+"lat": 47.60357,
+"lng": -122.32945,
+"timezone": "America/Los_Angeles"
+},
+{
+"slug": "detroit-mi",
+"rank": 14,
+"name": "Detroit",
+"state": "MI",
+"principal_city": "Detroit",
+"lat": 42.33168,
+"lng": -83.048,
+"timezone": "America/Detroit"
+},
+{
+"slug": "orlando-daytona-beach-melbourne-fl",
+"rank": 15,
+"name": "Orlando–Daytona Beach–Melbourne",
+"state": "FL",
+"principal_city": "Orlando",
+"lat": 28.53822,
+"lng": -81.37739,
+"timezone": "America/New_York"
+},
+{
+"slug": "minneapolis-st-paul-mn",
+"rank": 16,
+"name": "Minneapolis–St. Paul",
+"state": "MN",
+"principal_city": "Minneapolis",
+"lat": 44.97902,
+"lng": -93.26494,
+"timezone": "America/Chicago"
+},
+{
+"slug": "denver-co",
+"rank": 17,
+"name": "Denver",
+"state": "CO",
+"principal_city": "Denver",
+"lat": 39.74001,
+"lng": -104.99202,
+"timezone": "America/Denver"
+},
+{
+"slug": "miami-fort-lauderdale-fl",
+"rank": 18,
+"name": "Miami–Fort Lauderdale",
+"state": "FL",
+"principal_city": "Miami",
+"lat": 25.77481,
+"lng": -80.19773,
+"timezone": "America/New_York"
+},
+{
+"slug": "cleveland-akron-canton-oh",
+"rank": 19,
+"name": "Cleveland–Akron (Canton)",
+"state": "OH",
+"principal_city": "Cleveland",
+"lat": 41.50473,
+"lng": -81.69074,
+"timezone": "America/New_York"
+},
+{
+"slug": "sacramento-stockton-modesto-ca",
+"rank": 20,
+"name": "Sacramento–Stockton–Modesto",
+"state": "CA",
+"principal_city": "Sacramento",
+"lat": 38.57944,
+"lng": -121.49085,
+"timezone": "America/Los_Angeles"
+},
+{
+"slug": "charlotte-nc",
+"rank": 21,
+"name": "Charlotte",
+"state": "NC",
+"principal_city": "Charlotte",
+"lat": 35.22286,
+"lng": -80.83796,
+"timezone": "America/New_York"
+},
+{
+"slug": "raleigh-durham-fayetteville-nc",
+"rank": 22,
+"name": "Raleigh–Durham (Fayetteville)",
+"state": "NC",
+"principal_city": "Raleigh",
+"lat": 35.78543,
+"lng": -78.6427,
+"timezone": "America/New_York"
+},
+{
+"slug": "portland-or-or",
+"rank": 23,
+"name": "Portland, OR",
+"state": "OR",
+"principal_city": "Portland",
+"lat": 45.51179,
+"lng": -122.67563,
+"timezone": "America/Los_Angeles"
+},
+{
+"slug": "st-louis-mo",
+"rank": 24,
+"name": "St. Louis",
+"state": "MO",
+"principal_city": "St. Louis",
+"lat": 38.62775,
+"lng": -90.19956,
+"timezone": "America/Chicago"
+},
+{
+"slug": "nashville-tn",
+"rank": 25,
+"name": "Nashville",
+"state": "TN",
+"principal_city": "Nashville",
+"lat": 36.16792,
+"lng": -86.77798,
+"timezone": "America/Chicago"
+},
+{
+"slug": "indianapolis-in",
+"rank": 26,
+"name": "Indianapolis",
+"state": "IN",
+"principal_city": "Indianapolis",
+"lat": 39.76691,
+"lng": -86.15012,
+"timezone": "America/Indiana/Indianapolis"
+},
+{
+"slug": "pittsburgh-pa",
+"rank": 27,
+"name": "Pittsburgh",
+"state": "PA",
+"principal_city": "Pittsburgh",
+"lat": 40.43851,
+"lng": -79.99734,
+"timezone": "America/New_York"
+},
+{
+"slug": "salt-lake-city-ut",
+"rank": 28,
+"name": "Salt Lake City",
+"state": "UT",
+"principal_city": "Salt Lake City",
+"lat": 40.76031,
+"lng": -111.88822,
+"timezone": "America/Denver"
+},
+{
+"slug": "baltimore-md",
+"rank": 29,
+"name": "Baltimore",
+"state": "MD",
+"principal_city": "Baltimore",
+"lat": 39.29058,
+"lng": -76.60926,
+"timezone": "America/New_York"
+},
+{
+"slug": "san-diego-ca",
+"rank": 30,
+"name": "San Diego",
+"state": "CA",
+"principal_city": "San Diego",
+"lat": 32.71568,
+"lng": -117.16171,
+"timezone": "America/Los_Angeles"
+},
+{
+"slug": "san-antonio-tx",
+"rank": 31,
+"name": "San Antonio",
+"state": "TX",
+"principal_city": "San Antonio",
+"lat": 29.42465,
+"lng": -98.4946,
+"timezone": "America/Chicago"
+},
+{
+"slug": "kansas-city-mo",
+"rank": 32,
+"name": "Kansas City",
+"state": "MO",
+"principal_city": "Kansas City",
+"lat": 39.10344,
+"lng": -94.58311,
+"timezone": "America/Chicago"
+},
+{
+"slug": "hartford-new-haven-ct",
+"rank": 33,
+"name": "Hartford–New Haven",
+"state": "CT",
+"principal_city": "Hartford",
+"lat": 41.76381,
+"lng": -72.67397,
+"timezone": "America/New_York"
+},
+{
+"slug": "austin-tx-tx",
+"rank": 34,
+"name": "Austin, TX",
+"state": "TX",
+"principal_city": "Austin",
+"lat": 30.26759,
+"lng": -97.74299,
+"timezone": "America/Chicago"
+},
+{
+"slug": "columbus-oh-oh",
+"rank": 35,
+"name": "Columbus, OH",
+"state": "OH",
+"principal_city": "Columbus",
+"lat": 39.96199,
+"lng": -83.00275,
+"timezone": "America/New_York"
+},
+{
+"slug": "greenville-spartanburg-asheville-anderso",
+"rank": 36,
+"name": "Greenville–Spartanburg–Asheville–Anderson",
+"state": "SC",
+"principal_city": "Greenville",
+"lat": 34.84829,
+"lng": -82.4001,
+"timezone": "America/New_York"
+},
+{
+"slug": "cincinnati-oh",
+"rank": 37,
+"name": "Cincinnati",
+"state": "OH",
+"principal_city": "Cincinnati",
+"lat": 39.10713,
+"lng": -84.50413,
+"timezone": "America/New_York"
+},
+{
+"slug": "milwaukee-wi",
+"rank": 38,
+"name": "Milwaukee",
+"state": "WI",
+"principal_city": "Milwaukee",
+"lat": 43.04223,
+"lng": -87.9069,
+"timezone": "America/Chicago"
+},
+{
+"slug": "west-palm-beach-fort-pierce-fl",
+"rank": 39,
+"name": "West Palm Beach–Fort Pierce",
+"state": "FL",
+"principal_city": "West Palm Beach",
+"lat": 26.7144,
+"lng": -80.05329,
+"timezone": "America/New_York"
+},
+{
+"slug": "las-vegas-nv",
+"rank": 40,
+"name": "Las Vegas",
+"state": "NV",
+"principal_city": "Las Vegas",
+"lat": 36.17193,
+"lng": -115.14001,
+"timezone": "America/Los_Angeles"
+},
+{
+"slug": "jacksonville-fl",
+"rank": 41,
+"name": "Jacksonville",
+"state": "FL",
+"principal_city": "Jacksonville",
+"lat": 30.33147,
+"lng": -81.65622,
+"timezone": "America/New_York"
+},
+{
+"slug": "harrisburg-lancaster-lebanon-york-pa",
+"rank": 42,
+"name": "Harrisburg–Lancaster–Lebanon–York",
+"state": "PA",
+"principal_city": "Harrisburg",
+"lat": 40.25986,
+"lng": -76.88223,
+"timezone": "America/New_York"
+},
+{
+"slug": "grand-rapids-kalamazoo-battle-creek-mi",
+"rank": 43,
+"name": "Grand Rapids–Kalamazoo–Battle Creek",
+"state": "MI",
+"principal_city": "Grand Rapids",
+"lat": 42.96642,
+"lng": -85.67195,
+"timezone": "America/Detroit"
+},
+{
+"slug": "norfolk-portsmouth-newport-news-va",
+"rank": 44,
+"name": "Norfolk–Portsmouth–Newport News",
+"state": "VA",
+"principal_city": "Norfolk",
+"lat": 36.84687,
+"lng": -76.28515,
+"timezone": "America/New_York"
+},
+{
+"slug": "birmingham-anniston-and-tuscaloosa-al",
+"rank": 45,
+"name": "Birmingham (Anniston and Tuscaloosa)",
+"state": "AL",
+"principal_city": "Birmingham",
+"lat": 33.52072,
+"lng": -86.81179,
+"timezone": "America/Chicago"
+},
+{
+"slug": "greensboro-high-point-winston-salem-nc",
+"rank": 46,
+"name": "Greensboro–High Point–Winston-Salem",
+"state": "NC",
+"principal_city": "Greensboro",
+"lat": 36.06906,
+"lng": -79.79497,
+"timezone": "America/New_York"
+},
+{
+"slug": "oklahoma-city-ok",
+"rank": 47,
+"name": "Oklahoma City",
+"state": "OK",
+"principal_city": "Oklahoma City",
+"lat": 35.47203,
+"lng": -97.52107,
+"timezone": "America/Chicago"
+},
+{
+"slug": "albuquerque-santa-fe-nm",
+"rank": 48,
+"name": "Albuquerque–Santa Fe",
+"state": "NM",
+"principal_city": "Albuquerque",
+"lat": 35.08423,
+"lng": -106.64905,
+"timezone": "America/Denver"
+},
+{
+"slug": "louisville-ky",
+"rank": 49,
+"name": "Louisville",
+"state": "KY",
+"principal_city": "Louisville",
+"lat": 38.25489,
+"lng": -85.76666,
+"timezone": "America/Kentucky/Louisville"
+},
+{
+"slug": "new-orleans-la",
+"rank": 50,
+"name": "New Orleans",
+"state": "LA",
+"principal_city": "New Orleans",
+"lat": 29.9537,
+"lng": -90.07775,
+"timezone": "America/Chicago"
+},
+{
+"slug": "memphis-tn",
+"rank": 51,
+"name": "Memphis",
+"state": "TN",
+"principal_city": "Memphis",
+"lat": 35.14976,
+"lng": -90.04925,
+"timezone": "America/Chicago"
+},
+{
+"slug": "providence-new-bedford-ri",
+"rank": 52,
+"name": "Providence–New Bedford",
+"state": "RI",
+"principal_city": "Providence",
+"lat": 41.82388,
+"lng": -71.41198,
+"timezone": "America/New_York"
+},
+{
+"slug": "fort-myers-naples-fl",
+"rank": 53,
+"name": "Fort Myers–Naples",
+"state": "FL",
+"principal_city": "Fort Myers",
+"lat": 26.64084,
+"lng": -81.86793,
+"timezone": "America/New_York"
+},
+{
+"slug": "fresno-visalia-ca",
+"rank": 54,
+"name": "Fresno–Visalia",
+"state": "CA",
+"principal_city": "Fresno",
+"lat": 36.74095,
+"lng": -119.78536,
+"timezone": "America/Los_Angeles"
+},
+{
+"slug": "buffalo-ny",
+"rank": 55,
+"name": "Buffalo",
+"state": "NY",
+"principal_city": "Buffalo",
+"lat": 42.88545,
+"lng": -78.87846,
+"timezone": "America/New_York"
+},
+{
+"slug": "richmond-petersburg-va",
+"rank": 56,
+"name": "Richmond–Petersburg",
+"state": "VA",
+"principal_city": "Richmond",
+"lat": 37.54068,
+"lng": -77.43367,
+"timezone": "America/New_York"
+},
+{
+"slug": "mobile-pensacola-fort-walton-beach-al",
+"rank": 57,
+"name": "Mobile–Pensacola (Fort Walton Beach)",
+"state": "AL",
+"principal_city": "Mobile",
+"lat": 30.68648,
+"lng": -88.05297,
+"timezone": "America/Chicago"
+},
+{
+"slug": "little-rock-pine-bluff-ar",
+"rank": 58,
+"name": "Little Rock–Pine Bluff",
+"state": "AR",
+"principal_city": "Little Rock",
+"lat": 34.7487,
+"lng": -92.27485,
+"timezone": "America/Chicago"
+},
+{
+"slug": "wilkes-barre-scranton-hazleton-pa",
+"rank": 59,
+"name": "Wilkes-Barre–Scranton–Hazleton",
+"state": "PA",
+"principal_city": "Wilkes-Barre",
+"lat": 41.24323,
+"lng": -75.87594,
+"timezone": "America/New_York"
+},
+{
+"slug": "knoxville-tn",
+"rank": 60,
+"name": "Knoxville",
+"state": "TN",
+"principal_city": "Knoxville",
+"lat": 35.96068,
+"lng": -83.92103,
+"timezone": "America/New_York"
+},
+{
+"slug": "tulsa-ok",
+"rank": 61,
+"name": "Tulsa",
+"state": "OK",
+"principal_city": "Tulsa",
+"lat": 36.15011,
+"lng": -95.99352,
+"timezone": "America/Chicago"
+},
+{
+"slug": "albany-schenectady-troy-ny",
+"rank": 62,
+"name": "Albany–Schenectady–Troy",
+"state": "NY",
+"principal_city": "Albany",
+"lat": 42.65155,
+"lng": -73.75521,
+"timezone": "America/New_York"
+},
+{
+"slug": "lexington-ky",
+"rank": 63,
+"name": "Lexington",
+"state": "KY",
+"principal_city": "Lexington",
+"lat": 38.04861,
+"lng": -84.5003,
+"timezone": "America/New_York"
+},
+{
+"slug": "dayton-oh",
+"rank": 64,
+"name": "Dayton",
+"state": "OH",
+"principal_city": "Dayton",
+"lat": 39.7592,
+"lng": -84.19381,
+"timezone": "America/New_York"
+},
+{
+"slug": "tucson-sierra-vista-az",
+"rank": 65,
+"name": "Tucson (Sierra Vista)",
+"state": "AZ",
+"principal_city": "Tucson",
+"lat": 32.22177,
+"lng": -110.96977,
+"timezone": "America/Phoenix"
+},
+{
+"slug": "spokane-wa",
+"rank": 66,
+"name": "Spokane",
+"state": "WA",
+"principal_city": "Spokane",
+"lat": 47.65726,
+"lng": -117.41162,
+"timezone": "America/Los_Angeles"
+},
+{
+"slug": "des-moines-ames-ia",
+"rank": 67,
+"name": "Des Moines–Ames",
+"state": "IA",
+"principal_city": "Des Moines",
+"lat": 41.58981,
+"lng": -93.61538,
+"timezone": "America/Chicago"
+},
+{
+"slug": "green-bay-appleton-wi",
+"rank": 68,
+"name": "Green Bay–Appleton",
+"state": "WI",
+"principal_city": "Green Bay",
+"lat": 44.5132,
+"lng": -88.00987,
+"timezone": "America/Chicago"
+},
+{
+"slug": "honolulu-hi",
+"rank": 69,
+"name": "Honolulu",
+"state": "HI",
+"principal_city": "Honolulu",
+"lat": 21.30493,
+"lng": -157.85788,
+"timezone": "Pacific/Honolulu"
+},
+{
+"slug": "roanoke-lynchburg-va",
+"rank": 70,
+"name": "Roanoke–Lynchburg",
+"state": "VA",
+"principal_city": "Roanoke",
+"lat": 37.27152,
+"lng": -79.94057,
+"timezone": "America/New_York"
+},
+{
+"slug": "wichita-hutchinson-ks",
+"rank": 71,
+"name": "Wichita–Hutchinson",
+"state": "KS",
+"principal_city": "Wichita",
+"lat": 37.68749,
+"lng": -97.33558,
+"timezone": "America/Chicago"
+},
+{
+"slug": "flint-saginaw-bay-city-mi",
+"rank": 72,
+"name": "Flint–Saginaw–Bay City",
+"state": "MI",
+"principal_city": "Flint",
+"lat": 43.01148,
+"lng": -83.68683,
+"timezone": "America/Detroit"
+},
+{
+"slug": "omaha-ne",
+"rank": 73,
+"name": "Omaha",
+"state": "NE",
+"principal_city": "Omaha",
+"lat": 41.26068,
+"lng": -95.94026,
+"timezone": "America/Chicago"
+},
+{
+"slug": "springfield-mo-mo",
+"rank": 74,
+"name": "Springfield, MO",
+"state": "MO",
+"principal_city": "Springfield",
+"lat": 37.20897,
+"lng": -93.2916,
+"timezone": "America/Chicago"
+},
+{
+"slug": "huntsville-decatur-florence-al",
+"rank": 75,
+"name": "Huntsville–Decatur (Florence)",
+"state": "AL",
+"principal_city": "Huntsville",
+"lat": 34.72929,
+"lng": -86.5851,
+"timezone": "America/Chicago"
+},
+{
+"slug": "columbia-sc-sc",
+"rank": 76,
+"name": "Columbia, SC",
+"state": "SC",
+"principal_city": "Columbia",
+"lat": 33.99882,
+"lng": -81.04537,
+"timezone": "America/New_York"
+},
+{
+"slug": "madison-wi",
+"rank": 77,
+"name": "Madison",
+"state": "WI",
+"principal_city": "Madison",
+"lat": 43.07313,
+"lng": -89.38644,
+"timezone": "America/Chicago"
+},
+{
+"slug": "portland-auburn-me",
+"rank": 78,
+"name": "Portland–Auburn",
+"state": "ME",
+"principal_city": "Portland",
+"lat": 43.65915,
+"lng": -70.25665,
+"timezone": "America/New_York"
+},
+{
+"slug": "rochester-ny-ny",
+"rank": 79,
+"name": "Rochester, NY",
+"state": "NY",
+"principal_city": "Rochester",
+"lat": 43.1558,
+"lng": -77.61632,
+"timezone": "America/New_York"
+},
+{
+"slug": "harlingen-weslaco-brownsville-mcallen-tx",
+"rank": 80,
+"name": "Harlingen–Weslaco–Brownsville–McAllen",
+"state": "TX",
+"principal_city": "Harlingen",
+"lat": 26.18986,
+"lng": -97.69555,
+"timezone": "America/Chicago"
+},
+{
+"slug": "toledo-oh",
+"rank": 81,
+"name": "Toledo",
+"state": "OH",
+"principal_city": "Toledo",
+"lat": 41.65404,
+"lng": -83.53674,
+"timezone": "America/New_York"
+},
+{
+"slug": "charleston-huntington-wv",
+"rank": 82,
+"name": "Charleston–Huntington",
+"state": "WV",
+"principal_city": "Charleston",
+"lat": 38.35016,
+"lng": -81.63895,
+"timezone": "America/New_York"
+},
+{
+"slug": "waco-temple-bryan-tx",
+"rank": 83,
+"name": "Waco–Temple–Bryan",
+"state": "TX",
+"principal_city": "Waco",
+"lat": 31.57182,
+"lng": -97.1495,
+"timezone": "America/Chicago"
+},
+{
+"slug": "savannah-ga",
+"rank": 84,
+"name": "Savannah",
+"state": "GA",
+"principal_city": "Savannah",
+"lat": 32.08091,
+"lng": -81.09119,
+"timezone": "America/New_York"
+},
+{
+"slug": "charleston-sc-sc",
+"rank": 85,
+"name": "Charleston, SC",
+"state": "SC",
+"principal_city": "Charleston",
+"lat": 32.78115,
+"lng": -79.9316,
+"timezone": "America/New_York"
+},
+{
+"slug": "chattanooga-tn",
+"rank": 86,
+"name": "Chattanooga",
+"state": "TN",
+"principal_city": "Chattanooga",
+"lat": 35.04672,
+"lng": -85.30947,
+"timezone": "America/New_York"
+},
+{
+"slug": "colorado-springs-pueblo-co",
+"rank": 87,
+"name": "Colorado Springs–Pueblo",
+"state": "CO",
+"principal_city": "Colorado Springs",
+"lat": 38.83352,
+"lng": -104.82181,
+"timezone": "America/Denver"
+},
+{
+"slug": "syracuse-ny",
+"rank": 88,
+"name": "Syracuse",
+"state": "NY",
+"principal_city": "Syracuse",
+"lat": 43.05042,
+"lng": -76.14738,
+"timezone": "America/New_York"
+},
+{
+"slug": "el-paso-las-cruces-tx",
+"rank": 89,
+"name": "El Paso (Las Cruces)",
+"state": "TX",
+"principal_city": "El Paso",
+"lat": 31.75916,
+"lng": -106.48749,
+"timezone": "America/Denver"
+},
+{
+"slug": "paducah-cape-girardeau-harrisburg-ky",
+"rank": 90,
+"name": "Paducah–Cape Girardeau–Harrisburg",
+"state": "KY",
+"principal_city": "Paducah",
+"lat": 37.08571,
+"lng": -88.59585,
+"timezone": "America/Chicago"
+},
+{
+"slug": "shreveport-texarkana-la",
+"rank": 91,
+"name": "Shreveport–Texarkana",
+"state": "LA",
+"principal_city": "Shreveport",
+"lat": 32.51487,
+"lng": -93.74689,
+"timezone": "America/Chicago"
+},
+{
+"slug": "champaign-urbana-springfield-decatur-il",
+"rank": 92,
+"name": "Champaign–Urbana–Springfield–Decatur",
+"state": "IL",
+"principal_city": "Champaign",
+"lat": 40.11426,
+"lng": -88.2435,
+"timezone": "America/Chicago"
+},
+{
+"slug": "burlington-plattsburgh-vt",
+"rank": 93,
+"name": "Burlington–Plattsburgh",
+"state": "VT",
+"principal_city": "Burlington",
+"lat": 44.47593,
+"lng": -73.21277,
+"timezone": "America/New_York"
+},
+{
+"slug": "cedar-rapids-waterloo-iowa-city-dubuque-",
+"rank": 94,
+"name": "Cedar Rapids–Waterloo–Iowa City–Dubuque",
+"state": "IA",
+"principal_city": "Cedar Rapids",
+"lat": 41.97647,
+"lng": -91.67342,
+"timezone": "America/Chicago"
+},
+{
+"slug": "baton-rouge-la",
+"rank": 95,
+"name": "Baton Rouge",
+"state": "LA",
+"principal_city": "Baton Rouge",
+"lat": 30.44335,
+"lng": -91.18664,
+"timezone": "America/Chicago"
+},
+{
+"slug": "fort-smith-fayetteville-springdale-roger",
+"rank": 96,
+"name": "Fort Smith–Fayetteville–Springdale–Rogers",
+"state": "AR",
+"principal_city": "Fort Smith",
+"lat": 35.3847,
+"lng": -94.42145,
+"timezone": "America/Chicago"
+},
+{
+"slug": "myrtle-beach-florence-sc",
+"rank": 97,
+"name": "Myrtle Beach–Florence",
+"state": "SC",
+"principal_city": "Myrtle Beach",
+"lat": 33.69372,
+"lng": -78.88231,
+"timezone": "America/New_York"
+},
+{
+"slug": "boise-id",
+"rank": 98,
+"name": "Boise",
+"state": "ID",
+"principal_city": "Boise",
+"lat": 43.60764,
+"lng": -116.1934,
+"timezone": "America/Boise"
+},
+{
+"slug": "jackson-ms-ms",
+"rank": 99,
+"name": "Jackson, MS",
+"state": "MS",
+"principal_city": "Jackson",
+"lat": 32.29896,
+"lng": -90.18044,
+"timezone": "America/Chicago"
+},
+{
+"slug": "south-bend-elkhart-in",
+"rank": 100,
+"name": "South Bend–Elkhart",
+"state": "IN",
+"principal_city": "South Bend",
+"lat": 41.67907,
+"lng": -86.25405,
+"timezone": "America/Indiana/Indianapolis"
+},
+{
+"slug": "tri-cities-tn-va-tn",
+"rank": 101,
+"name": "Tri-Cities, TN-VA",
+"state": "TN",
+"principal_city": "Johnson City",
+"lat": 36.32008,
+"lng": -82.34518,
+"timezone": "America/New_York"
+},
+{
+"slug": "greenville-new-bern-washington-nc",
+"rank": 102,
+"name": "Greenville–New Bern–Washington",
+"state": "NC",
+"principal_city": "Greenville",
+"lat": 35.61218,
+"lng": -77.38102,
+"timezone": "America/New_York"
+},
+{
+"slug": "reno-nv",
+"rank": 103,
+"name": "Reno",
+"state": "NV",
+"principal_city": "Reno",
+"lat": 39.52766,
+"lng": -119.81353,
+"timezone": "America/Los_Angeles"
+},
+{
+"slug": "davenport-rock-island-moline-ia",
+"rank": 104,
+"name": "Davenport–Rock Island–Moline",
+"state": "IA",
+"principal_city": "Davenport",
+"lat": 41.53826,
+"lng": -90.57602,
+"timezone": "America/Chicago"
+},
+{
+"slug": "tallahassee-thomasville-fl",
+"rank": 105,
+"name": "Tallahassee–Thomasville",
+"state": "FL",
+"principal_city": "Tallahassee",
+"lat": 30.43978,
+"lng": -84.28065,
+"timezone": "America/New_York"
+},
+{
+"slug": "tyler-longview-lufkin-nacogdoches-tx",
+"rank": 106,
+"name": "Tyler–Longview (Lufkin–Nacogdoches)",
+"state": "TX",
+"principal_city": "Tyler",
+"lat": 32.34763,
+"lng": -95.2943,
+"timezone": "America/Chicago"
+},
+{
+"slug": "lincoln-hastings-kearney-ne",
+"rank": 107,
+"name": "Lincoln–Hastings–Kearney",
+"state": "NE",
+"principal_city": "Lincoln",
+"lat": 40.81362,
+"lng": -96.7073,
+"timezone": "America/Chicago"
+},
+{
+"slug": "augusta-aiken-ga",
+"rank": 108,
+"name": "Augusta–Aiken",
+"state": "GA",
+"principal_city": "Augusta",
+"lat": 33.47935,
+"lng": -81.97519,
+"timezone": "America/New_York"
+},
+{
+"slug": "evansville-in",
+"rank": 109,
+"name": "Evansville",
+"state": "IN",
+"principal_city": "Evansville",
+"lat": 37.97708,
+"lng": -87.56405,
+"timezone": "America/Chicago"
+},
+{
+"slug": "fort-wayne-in",
+"rank": 110,
+"name": "Fort Wayne",
+"state": "IN",
+"principal_city": "Fort Wayne",
+"lat": 41.08026,
+"lng": -85.13831,
+"timezone": "America/Indiana/Indianapolis"
+},
+{
+"slug": "sioux-falls-mitchell-sd",
+"rank": 111,
+"name": "Sioux Falls (Mitchell)",
+"state": "SD",
+"principal_city": "Sioux Falls",
+"lat": 43.54576,
+"lng": -96.73131,
+"timezone": "America/Chicago"
+},
+{
+"slug": "johnstown-altoona-state-college-pa",
+"rank": 112,
+"name": "Johnstown–Altoona–State College",
+"state": "PA",
+"principal_city": "Johnstown",
+"lat": 40.32726,
+"lng": -78.91835,
+"timezone": "America/New_York"
+},
+{
+"slug": "fargo-valley-city-nd",
+"rank": 113,
+"name": "Fargo–Valley City",
+"state": "ND",
+"principal_city": "Fargo",
+"lat": 46.87591,
+"lng": -96.782,
+"timezone": "America/Chicago"
+},
+{
+"slug": "yakima-pasco-richland-kennewick-wa",
+"rank": 114,
+"name": "Yakima–Pasco–Richland–Kennewick",
+"state": "WA",
+"principal_city": "Yakima",
+"lat": 46.60464,
+"lng": -120.50729,
+"timezone": "America/Los_Angeles"
+},
+{
+"slug": "springfield-holyoke-ma",
+"rank": 115,
+"name": "Springfield–Holyoke",
+"state": "MA",
+"principal_city": "Springfield",
+"lat": 42.10125,
+"lng": -72.58929,
+"timezone": "America/New_York"
+},
+{
+"slug": "traverse-city-cadillac-mi",
+"rank": 116,
+"name": "Traverse City–Cadillac",
+"state": "MI",
+"principal_city": "Traverse City",
+"lat": 44.76028,
+"lng": -85.61584,
+"timezone": "America/Detroit"
+},
+{
+"slug": "lansing-mi",
+"rank": 117,
+"name": "Lansing",
+"state": "MI",
+"principal_city": "Lansing",
+"lat": 42.73194,
+"lng": -84.55225,
+"timezone": "America/Detroit"
+},
+{
+"slug": "youngstown-oh",
+"rank": 118,
+"name": "Youngstown",
+"state": "OH",
+"principal_city": "Youngstown",
+"lat": 41.09816,
+"lng": -80.65074,
+"timezone": "America/New_York"
+},
+{
+"slug": "macon-ga",
+"rank": 119,
+"name": "Macon",
+"state": "GA",
+"principal_city": "Macon",
+"lat": 32.83997,
+"lng": -83.62805,
+"timezone": "America/New_York"
+},
+{
+"slug": "eugene-or",
+"rank": 120,
+"name": "Eugene",
+"state": "OR",
+"principal_city": "Eugene",
+"lat": 44.04992,
+"lng": -123.08829,
+"timezone": "America/Los_Angeles"
+},
+{
+"slug": "montgomery-selma-al",
+"rank": 121,
+"name": "Montgomery–Selma",
+"state": "AL",
+"principal_city": "Montgomery",
+"lat": 32.38015,
+"lng": -86.30005,
+"timezone": "America/Chicago"
+},
+{
+"slug": "peoria-bloomington-il",
+"rank": 122,
+"name": "Peoria–Bloomington",
+"state": "IL",
+"principal_city": "Peoria",
+"lat": 40.69236,
+"lng": -89.58799,
+"timezone": "America/Chicago"
+},
+{
+"slug": "santa-barbara-santa-maria-san-luis-obisp",
+"rank": 123,
+"name": "Santa Barbara–Santa Maria–San Luis Obispo",
+"state": "CA",
+"principal_city": "Santa Barbara",
+"lat": 34.42138,
+"lng": -119.70203,
+"timezone": "America/Los_Angeles"
+},
+{
+"slug": "lafayette-la-la",
+"rank": 124,
+"name": "Lafayette, LA",
+"state": "LA",
+"principal_city": "Lafayette",
+"lat": 30.22032,
+"lng": -92.01705,
+"timezone": "America/Chicago"
+},
+{
+"slug": "bakersfield-ca",
+"rank": 125,
+"name": "Bakersfield",
+"state": "CA",
+"principal_city": "Bakersfield",
+"lat": 35.3673,
+"lng": -119.01886,
+"timezone": "America/Los_Angeles"
+},
+{
+"slug": "wilmington-nc-nc",
+"rank": 126,
+"name": "Wilmington, NC",
+"state": "NC",
+"principal_city": "Wilmington",
+"lat": 34.23525,
+"lng": -77.94603,
+"timezone": "America/New_York"
+},
+{
+"slug": "columbus-ga-ga",
+"rank": 127,
+"name": "Columbus, GA",
+"state": "GA",
+"principal_city": "Columbus",
+"lat": 32.46288,
+"lng": -84.98757,
+"timezone": "America/New_York"
+},
+{
+"slug": "monterey-salinas-ca",
+"rank": 128,
+"name": "Monterey–Salinas",
+"state": "CA",
+"principal_city": "Monterey",
+"lat": 36.5982,
+"lng": -121.89647,
+"timezone": "America/Los_Angeles"
+},
+{
+"slug": "la-crosse-eau-claire-wi",
+"rank": 129,
+"name": "La Crosse–Eau Claire",
+"state": "WI",
+"principal_city": "La Crosse",
+"lat": 43.81267,
+"lng": -91.25206,
+"timezone": "America/Chicago"
+},
+{
+"slug": "corpus-christi-tx",
+"rank": 130,
+"name": "Corpus Christi",
+"state": "TX",
+"principal_city": "Corpus Christi",
+"lat": 27.79641,
+"lng": -97.40389,
+"timezone": "America/Chicago"
+},
+{
+"slug": "salisbury-md",
+"rank": 131,
+"name": "Salisbury",
+"state": "MD",
+"principal_city": "Salisbury",
+"lat": 38.36553,
+"lng": -75.59971,
+"timezone": "America/New_York"
+},
+{
+"slug": "amarillo-tx",
+"rank": 132,
+"name": "Amarillo",
+"state": "TX",
+"principal_city": "Amarillo",
+"lat": 35.20728,
+"lng": -101.83411,
+"timezone": "America/Chicago"
+},
+{
+"slug": "wausau-rhinelander-wi",
+"rank": 133,
+"name": "Wausau–Rhinelander",
+"state": "WI",
+"principal_city": "Wausau",
+"lat": 44.95953,
+"lng": -89.63031,
+"timezone": "America/Chicago"
+},
+{
+"slug": "columbus-tupelo-west-point-starkville-ms",
+"rank": 134,
+"name": "Columbus–Tupelo–West Point–Starkville",
+"state": "MS",
+"principal_city": "Tupelo",
+"lat": 34.25741,
+"lng": -88.70783,
+"timezone": "America/Chicago"
+},
+{
+"slug": "columbia-jefferson-city-mo",
+"rank": 135,
+"name": "Columbia–Jefferson City",
+"state": "MO",
+"principal_city": "Columbia",
+"lat": 38.95252,
+"lng": -92.33415,
+"timezone": "America/Chicago"
+},
+{
+"slug": "chico-redding-ca",
+"rank": 136,
+"name": "Chico–Redding",
+"state": "CA",
+"principal_city": "Chico",
+"lat": 39.73225,
+"lng": -121.84208,
+"timezone": "America/Los_Angeles"
+},
+{
+"slug": "rockford-il",
+"rank": 137,
+"name": "Rockford",
+"state": "IL",
+"principal_city": "Rockford",
+"lat": 42.2669,
+"lng": -89.0774,
+"timezone": "America/Chicago"
+},
+{
+"slug": "duluth-superior-mn",
+"rank": 138,
+"name": "Duluth–Superior",
+"state": "MN",
+"principal_city": "Duluth",
+"lat": 46.78796,
+"lng": -92.09985,
+"timezone": "America/Chicago"
+},
+{
+"slug": "medford-klamath-falls-or",
+"rank": 139,
+"name": "Medford–Klamath Falls",
+"state": "OR",
+"principal_city": "Medford",
+"lat": 42.32356,
+"lng": -122.87561,
+"timezone": "America/Los_Angeles"
+},
+{
+"slug": "lubbock-tx",
+"rank": 140,
+"name": "Lubbock",
+"state": "TX",
+"principal_city": "Lubbock",
+"lat": 33.58451,
+"lng": -101.84462,
+"timezone": "America/Chicago"
+},
+{
+"slug": "topeka-ks",
+"rank": 141,
+"name": "Topeka",
+"state": "KS",
+"principal_city": "Topeka",
+"lat": 39.04926,
+"lng": -95.67119,
+"timezone": "America/Chicago"
+},
+{
+"slug": "monroe-el-dorado-la",
+"rank": 142,
+"name": "Monroe–El Dorado",
+"state": "LA",
+"principal_city": "Monroe",
+"lat": 32.50983,
+"lng": -92.11879,
+"timezone": "America/Chicago"
+},
+{
+"slug": "beaumont-port-arthur-tx",
+"rank": 143,
+"name": "Beaumont–Port Arthur",
+"state": "TX",
+"principal_city": "Beaumont",
+"lat": 30.08615,
+"lng": -94.10135,
+"timezone": "America/Chicago"
+},
+{
+"slug": "odessa-midland-tx",
+"rank": 144,
+"name": "Odessa–Midland",
+"state": "TX",
+"principal_city": "Odessa",
+"lat": 31.84928,
+"lng": -102.37493,
+"timezone": "America/Chicago"
+},
+{
+"slug": "palm-springs-ca",
+"rank": 145,
+"name": "Palm Springs",
+"state": "CA",
+"principal_city": "Palm Springs",
+"lat": 33.82321,
+"lng": -116.51196,
+"timezone": "America/Los_Angeles"
+},
+{
+"slug": "anchorage-ak",
+"rank": 146,
+"name": "Anchorage",
+"state": "AK",
+"principal_city": "Anchorage",
+"lat": 61.21752,
+"lng": -149.85815,
+"timezone": "America/Anchorage"
+},
+{
+"slug": "minot-bismarck-dickinson-williston-nd",
+"rank": 147,
+"name": "Minot–Bismarck–Dickinson (Williston)",
+"state": "ND",
+"principal_city": "Bismarck",
+"lat": 46.80536,
+"lng": -100.77969,
+"timezone": "America/Chicago"
+},
+{
+"slug": "panama-city-fl",
+"rank": 148,
+"name": "Panama City",
+"state": "FL",
+"principal_city": "Panama City",
+"lat": 30.1604,
+"lng": -85.66033,
+"timezone": "America/Chicago"
+},
+{
+"slug": "sioux-city-ia",
+"rank": 149,
+"name": "Sioux City",
+"state": "IA",
+"principal_city": "Sioux City",
+"lat": 42.4999,
+"lng": -96.42086,
+"timezone": "America/Chicago"
+},
+{
+"slug": "wichita-falls-lawton-tx",
+"rank": 150,
+"name": "Wichita Falls–Lawton",
+"state": "TX",
+"principal_city": "Wichita Falls",
+"lat": 33.90874,
+"lng": -98.50023,
+"timezone": "America/Chicago"
+},
+{
+"slug": "joplin-pittsburg-mo",
+"rank": 151,
+"name": "Joplin–Pittsburg",
+"state": "MO",
+"principal_city": "Joplin",
+"lat": 37.08476,
+"lng": -94.51347,
+"timezone": "America/Chicago"
+},
+{
+"slug": "albany-ga-ga",
+"rank": 152,
+"name": "Albany, GA",
+"state": "GA",
+"principal_city": "Albany",
+"lat": 31.5814,
+"lng": -84.15602,
+"timezone": "America/New_York"
+},
+{
+"slug": "rochester-mason-city-austin-mn",
+"rank": 153,
+"name": "Rochester–Mason City–Austin",
+"state": "MN",
+"principal_city": "Rochester",
+"lat": 44.01932,
+"lng": -92.45893,
+"timezone": "America/Chicago"
+},
+{
+"slug": "erie-pa",
+"rank": 154,
+"name": "Erie",
+"state": "PA",
+"principal_city": "Erie",
+"lat": 42.12982,
+"lng": -80.0855,
+"timezone": "America/New_York"
+},
+{
+"slug": "idaho-falls-pocatello-jackson-id",
+"rank": 155,
+"name": "Idaho Falls–Pocatello (Jackson)",
+"state": "ID",
+"principal_city": "Idaho Falls",
+"lat": 43.49211,
+"lng": -112.04227,
+"timezone": "America/Boise"
+},
+{
+"slug": "bangor-me",
+"rank": 156,
+"name": "Bangor",
+"state": "ME",
+"principal_city": "Bangor",
+"lat": 44.80178,
+"lng": -68.77059,
+"timezone": "America/New_York"
+},
+{
+"slug": "gainesville-fl",
+"rank": 157,
+"name": "Gainesville",
+"state": "FL",
+"principal_city": "Gainesville",
+"lat": 29.65198,
+"lng": -82.32265,
+"timezone": "America/New_York"
+},
+{
+"slug": "biloxi-gulfport-ms",
+"rank": 158,
+"name": "Biloxi–Gulfport",
+"state": "MS",
+"principal_city": "Biloxi",
+"lat": 30.39438,
+"lng": -88.89639,
+"timezone": "America/Chicago"
+},
+{
+"slug": "terre-haute-in",
+"rank": 159,
+"name": "Terre Haute",
+"state": "IN",
+"principal_city": "Terre Haute",
+"lat": 39.46649,
+"lng": -87.41301,
+"timezone": "America/Indiana/Indianapolis"
+},
+{
+"slug": "sherman-ada-tx",
+"rank": 160,
+"name": "Sherman–Ada",
+"state": "TX",
+"principal_city": "Sherman",
+"lat": 33.63604,
+"lng": -96.60913,
+"timezone": "America/Chicago"
+},
+{
+"slug": "missoula-mt",
+"rank": 161,
+"name": "Missoula",
+"state": "MT",
+"principal_city": "Missoula",
+"lat": 46.87278,
+"lng": -113.99625,
+"timezone": "America/Denver"
+},
+{
+"slug": "binghamton-ny",
+"rank": 162,
+"name": "Binghamton",
+"state": "NY",
+"principal_city": "Binghamton",
+"lat": 42.0987,
+"lng": -75.91133,
+"timezone": "America/New_York"
+},
+{
+"slug": "wheeling-steubenville-wv",
+"rank": 163,
+"name": "Wheeling–Steubenville",
+"state": "WV",
+"principal_city": "Wheeling",
+"lat": 40.06398,
+"lng": -80.72141,
+"timezone": "America/New_York"
+},
+{
+"slug": "yuma-el-centro-az",
+"rank": 164,
+"name": "Yuma–El Centro",
+"state": "AZ",
+"principal_city": "Yuma",
+"lat": 32.68549,
+"lng": -114.62461,
+"timezone": "America/Phoenix"
+},
+{
+"slug": "billings-mt",
+"rank": 165,
+"name": "Billings",
+"state": "MT",
+"principal_city": "Billings",
+"lat": 45.78426,
+"lng": -108.50607,
+"timezone": "America/Denver"
+},
+{
+"slug": "abilene-sweetwater-tx",
+"rank": 166,
+"name": "Abilene–Sweetwater",
+"state": "TX",
+"principal_city": "Abilene",
+"lat": 32.44918,
+"lng": -99.74156,
+"timezone": "America/Chicago"
+},
+{
+"slug": "bluefield-beckley-oak-hill-wv",
+"rank": 167,
+"name": "Bluefield–Beckley–Oak Hill",
+"state": "WV",
+"principal_city": "Bluefield",
+"lat": 37.26798,
+"lng": -81.22262,
+"timezone": "America/New_York"
+},
+{
+"slug": "hattiesburg-laurel-ms",
+"rank": 168,
+"name": "Hattiesburg–Laurel",
+"state": "MS",
+"principal_city": "Hattiesburg",
+"lat": 31.32761,
+"lng": -89.29109,
+"timezone": "America/Chicago"
+},
+{
+"slug": "rapid-city-sd",
+"rank": 169,
+"name": "Rapid City",
+"state": "SD",
+"principal_city": "Rapid City",
+"lat": 44.08146,
+"lng": -103.2308,
+"timezone": "America/Denver"
+},
+{
+"slug": "dothan-al",
+"rank": 170,
+"name": "Dothan",
+"state": "AL",
+"principal_city": "Dothan",
+"lat": 31.22348,
+"lng": -85.39338,
+"timezone": "America/Chicago"
+},
+{
+"slug": "utica-ny",
+"rank": 171,
+"name": "Utica",
+"state": "NY",
+"principal_city": "Utica",
+"lat": 43.09588,
+"lng": -75.24259,
+"timezone": "America/New_York"
+},
+{
+"slug": "clarksburg-weston-wv",
+"rank": 172,
+"name": "Clarksburg–Weston",
+"state": "WV",
+"principal_city": "Clarksburg",
+"lat": 39.27944,
+"lng": -80.34017,
+"timezone": "America/New_York"
+},
+{
+"slug": "harrisonburg-va",
+"rank": 173,
+"name": "Harrisonburg",
+"state": "VA",
+"principal_city": "Harrisonburg",
+"lat": 38.45163,
+"lng": -78.8697,
+"timezone": "America/New_York"
+},
+{
+"slug": "jackson-tn-tn",
+"rank": 174,
+"name": "Jackson, TN",
+"state": "TN",
+"principal_city": "Jackson",
+"lat": 35.6139,
+"lng": -88.8194,
+"timezone": "America/Chicago"
+},
+{
+"slug": "quincy-hannibal-keokuk-il",
+"rank": 175,
+"name": "Quincy–Hannibal–Keokuk",
+"state": "IL",
+"principal_city": "Quincy",
+"lat": 39.9356,
+"lng": -91.3962,
+"timezone": "America/Chicago"
+},
+{
+"slug": "charlottesville-va",
+"rank": 176,
+"name": "Charlottesville",
+"state": "VA",
+"principal_city": "Charlottesville",
+"lat": 38.03219,
+"lng": -78.47777,
+"timezone": "America/New_York"
+},
+{
+"slug": "lake-charles-la",
+"rank": 177,
+"name": "Lake Charles",
+"state": "LA",
+"principal_city": "Lake Charles",
+"lat": 30.22403,
+"lng": -93.22011,
+"timezone": "America/Chicago"
+},
+{
+"slug": "elmira-corning-ny",
+"rank": 178,
+"name": "Elmira (Corning)",
+"state": "NY",
+"principal_city": "Elmira",
+"lat": 42.09064,
+"lng": -76.79893,
+"timezone": "America/New_York"
+},
+{
+"slug": "watertown-ny",
+"rank": 179,
+"name": "Watertown",
+"state": "NY",
+"principal_city": "Watertown",
+"lat": 43.97586,
+"lng": -75.91428,
+"timezone": "America/New_York"
+},
+{
+"slug": "bowling-green-ky",
+"rank": 180,
+"name": "Bowling Green",
+"state": "KY",
+"principal_city": "Bowling Green",
+"lat": 36.99462,
+"lng": -86.44558,
+"timezone": "America/Chicago"
+},
+{
+"slug": "marquette-mi",
+"rank": 181,
+"name": "Marquette",
+"state": "MI",
+"principal_city": "Marquette",
+"lat": 46.54584,
+"lng": -87.41263,
+"timezone": "America/Detroit"
+},
+{
+"slug": "jonesboro-ar",
+"rank": 182,
+"name": "Jonesboro",
+"state": "AR",
+"principal_city": "Jonesboro",
+"lat": 35.83525,
+"lng": -90.70507,
+"timezone": "America/Chicago"
+},
+{
+"slug": "alexandria-la-la",
+"rank": 183,
+"name": "Alexandria, LA",
+"state": "LA",
+"principal_city": "Alexandria",
+"lat": 31.31266,
+"lng": -92.44568,
+"timezone": "America/Chicago"
+},
+{
+"slug": "laredo-tx",
+"rank": 184,
+"name": "Laredo",
+"state": "TX",
+"principal_city": "Laredo",
+"lat": 27.53092,
+"lng": -99.50231,
+"timezone": "America/Chicago"
+},
+{
+"slug": "butte-bozeman-mt",
+"rank": 185,
+"name": "Butte–Bozeman",
+"state": "MT",
+"principal_city": "Butte",
+"lat": 46.00194,
+"lng": -112.52118,
+"timezone": "America/Denver"
+},
+{
+"slug": "bend-or-or",
+"rank": 186,
+"name": "Bend, OR",
+"state": "OR",
+"principal_city": "Bend",
+"lat": 44.05782,
+"lng": -121.31537,
+"timezone": "America/Los_Angeles"
+},
+{
+"slug": "grand-junction-montrose-co",
+"rank": 187,
+"name": "Grand Junction–Montrose",
+"state": "CO",
+"principal_city": "Grand Junction",
+"lat": 39.06879,
+"lng": -108.56445,
+"timezone": "America/Denver"
+},
+{
+"slug": "twin-falls-id",
+"rank": 188,
+"name": "Twin Falls",
+"state": "ID",
+"principal_city": "Twin Falls",
+"lat": 42.55619,
+"lng": -114.4696,
+"timezone": "America/Boise"
+},
+{
+"slug": "lafayette-in-in",
+"rank": 189,
+"name": "Lafayette, IN",
+"state": "IN",
+"principal_city": "Lafayette",
+"lat": 40.41738,
+"lng": -86.87598,
+"timezone": "America/Indiana/Indianapolis"
+},
+{
+"slug": "lima-oh",
+"rank": 190,
+"name": "Lima",
+"state": "OH",
+"principal_city": "Lima",
+"lat": 40.74269,
+"lng": -84.10745,
+"timezone": "America/New_York"
+},
+{
+"slug": "great-falls-mt",
+"rank": 191,
+"name": "Great Falls",
+"state": "MT",
+"principal_city": "Great Falls",
+"lat": 47.50739,
+"lng": -111.30597,
+"timezone": "America/Denver"
+},
+{
+"slug": "meridian-ms",
+"rank": 192,
+"name": "Meridian",
+"state": "MS",
+"principal_city": "Meridian",
+"lat": 32.36508,
+"lng": -88.70308,
+"timezone": "America/Chicago"
+},
+{
+"slug": "cheyenne-scottsbluff-wy",
+"rank": 193,
+"name": "Cheyenne–Scottsbluff",
+"state": "WY",
+"principal_city": "Cheyenne",
+"lat": 41.13481,
+"lng": -104.82154,
+"timezone": "America/Denver"
+},
+{
+"slug": "parkersburg-wv",
+"rank": 194,
+"name": "Parkersburg",
+"state": "WV",
+"principal_city": "Parkersburg",
+"lat": 39.26372,
+"lng": -81.55857,
+"timezone": "America/New_York"
+},
+{
+"slug": "greenwood-greenville-ms",
+"rank": 195,
+"name": "Greenwood–Greenville",
+"state": "MS",
+"principal_city": "Greenwood",
+"lat": 33.51711,
+"lng": -90.18039,
+"timezone": "America/Chicago"
+},
+{
+"slug": "eureka-ca",
+"rank": 196,
+"name": "Eureka",
+"state": "CA",
+"principal_city": "Eureka",
+"lat": 40.80347,
+"lng": -124.15956,
+"timezone": "America/Los_Angeles"
+},
+{
+"slug": "san-angelo-tx",
+"rank": 197,
+"name": "San Angelo",
+"state": "TX",
+"principal_city": "San Angelo",
+"lat": 31.46183,
+"lng": -100.44256,
+"timezone": "America/Chicago"
+},
+{
+"slug": "casper-riverton-wy",
+"rank": 198,
+"name": "Casper–Riverton",
+"state": "WY",
+"principal_city": "Casper",
+"lat": 42.85008,
+"lng": -106.32713,
+"timezone": "America/Denver"
+},
+{
+"slug": "mankato-mn",
+"rank": 199,
+"name": "Mankato",
+"state": "MN",
+"principal_city": "Mankato",
+"lat": 44.16749,
+"lng": -94.00258,
+"timezone": "America/Chicago"
+},
+{
+"slug": "ottumwa-kirksville-ia",
+"rank": 200,
+"name": "Ottumwa–Kirksville",
+"state": "IA",
+"principal_city": "Ottumwa",
+"lat": 41.02046,
+"lng": -92.4162,
+"timezone": "America/Chicago"
+},
+{
+"slug": "st-joseph-mo",
+"rank": 201,
+"name": "St. Joseph",
+"state": "MO",
+"principal_city": "St. Joseph",
+"lat": 39.7666,
+"lng": -94.85571,
+"timezone": "America/Chicago"
+},
+{
+"slug": "fairbanks-ak",
+"rank": 202,
+"name": "Fairbanks",
+"state": "AK",
+"principal_city": "Fairbanks",
+"lat": 64.84527,
+"lng": -147.72213,
+"timezone": "America/Anchorage"
+},
+{
+"slug": "zanesville-oh",
+"rank": 203,
+"name": "Zanesville",
+"state": "OH",
+"principal_city": "Zanesville",
+"lat": 39.94054,
+"lng": -82.00139,
+"timezone": "America/New_York"
+},
+{
+"slug": "victoria-tx",
+"rank": 204,
+"name": "Victoria",
+"state": "TX",
+"principal_city": "Victoria",
+"lat": 28.80606,
+"lng": -97.00358,
+"timezone": "America/Chicago"
+},
+{
+"slug": "helena-mt",
+"rank": 205,
+"name": "Helena",
+"state": "MT",
+"principal_city": "Helena",
+"lat": 46.58976,
+"lng": -112.02065,
+"timezone": "America/Denver"
+},
+{
+"slug": "presque-isle-me",
+"rank": 206,
+"name": "Presque Isle",
+"state": "ME",
+"principal_city": "Presque Isle",
+"lat": 46.68161,
+"lng": -68.01538,
+"timezone": "America/New_York"
+},
+{
+"slug": "juneau-ak",
+"rank": 207,
+"name": "Juneau",
+"state": "AK",
+"principal_city": "Juneau",
+"lat": 58.29973,
+"lng": -134.40679,
+"timezone": "America/Juneau"
+},
+{
+"slug": "alpena-mi",
+"rank": 208,
+"name": "Alpena",
+"state": "MI",
+"principal_city": "Alpena",
+"lat": 45.06157,
+"lng": -83.44535,
+"timezone": "America/Detroit"
+},
+{
+"slug": "north-platte-ne",
+"rank": 209,
+"name": "North Platte",
+"state": "NE",
+"principal_city": "North Platte",
+"lat": 41.13632,
+"lng": -100.76333,
+"timezone": "America/Chicago"
+}
+]

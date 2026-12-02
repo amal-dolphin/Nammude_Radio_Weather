@@ -1,0 +1,165 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Transform: AWS::Serverless-2016-10-31
+Description: AirDesk Traffic & Weather - scheduled generation worker (EventBridge Scheduler -> Lambda)
+
+Parameters:
+  AppSecretName:
+    Type: String
+    Default: airdesk/app
+    Description: Secrets Manager secret (JSON) holding MONGO_URL, DB_NAME, HERE_API_KEY, OPENAI_API_KEY, OPENAI_MODEL
+  ScheduleGroupName:
+    Type: String
+    Default: airdesk
+  BackendPrincipalArn:
+    Type: String
+    Description: IAM user/role ARN the FastAPI backend uses to create/update/delete schedules
+  VpcSubnetIds:
+    Type: CommaDelimitedList
+    Default: ""
+    Description: Optional subnets if MongoDB is only reachable inside a VPC
+  VpcSecurityGroupIds:
+    Type: CommaDelimitedList
+    Default: ""
+
+Conditions:
+  UseVpc: !Not [!Equals [!Join ["", !Ref VpcSubnetIds], ""]]
+
+Resources:
+  AppSecret:
+    Type: AWS::SecretsManager::Secret
+    Properties:
+      Name: !Ref AppSecretName
+      Description: AirDesk provider and database credentials. Fill values in the console/CLI; never commit them.
+      SecretString: '{"MONGO_URL":"REPLACE_ME","DB_NAME":"REPLACE_ME","HERE_API_KEY":"REPLACE_ME","OPENAI_API_KEY":"REPLACE_ME","OPENAI_MODEL":"REPLACE_ME"}'
+
+  WorkerDLQ:
+    Type: AWS::SQS::Queue
+    Properties:
+      MessageRetentionPeriod: 1209600
+
+  ScheduleGroup:
+    Type: AWS::Scheduler::ScheduleGroup
+    Properties:
+      Name: !Ref ScheduleGroupName
+
+  WorkerFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      CodeUri: ../backend/
+      Handler: lambda_worker.handler
+      Runtime: python3.12
+      Timeout: 300
+      MemorySize: 512
+      Environment:
+        Variables:
+          APP_SECRET_ARN: !Ref AppSecret
+      VpcConfig: !If
+        - UseVpc
+        - SubnetIds: !Ref VpcSubnetIds
+          SecurityGroupIds: !Ref VpcSecurityGroupIds
+        - !Ref AWS::NoValue
+      DeadLetterQueue:
+        Type: SQS
+        TargetArn: !GetAtt WorkerDLQ.Arn
+      EventInvokeConfig:
+        MaximumRetryAttempts: 2
+        MaximumEventAgeInSeconds: 900
+      Policies:
+        - Statement:
+            - Effect: Allow
+              Action: secretsmanager:GetSecretValue
+              Resource: !Ref AppSecret
+            - Effect: Allow
+              Action: sqs:SendMessage
+              Resource: !GetAtt WorkerDLQ.Arn
+        - !If
+          - UseVpc
+          - VPCAccessPolicy: {}
+          - !Ref AWS::NoValue
+
+  SchedulerInvokeRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal: { Service: scheduler.amazonaws.com }
+            Action: sts:AssumeRole
+            Condition:
+              StringEquals: { "aws:SourceAccount": !Ref AWS::AccountId }
+      Policies:
+        - PolicyName: invoke-worker
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Effect: Allow
+                Action: lambda:InvokeFunction
+                Resource: [!GetAtt WorkerFunction.Arn, !Sub "${WorkerFunction.Arn}:*"]
+              - Effect: Allow
+                Action: sqs:SendMessage
+                Resource: !GetAtt WorkerDLQ.Arn
+
+  BackendSchedulerPolicy:
+    Type: AWS::IAM::ManagedPolicy
+    Properties:
+      Description: Least-privilege policy for the AirDesk backend to manage per-DMA schedules
+      PolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Action: [scheduler:CreateSchedule, scheduler:UpdateSchedule, scheduler:DeleteSchedule, scheduler:GetSchedule]
+            Resource: !Sub "arn:${AWS::Partition}:scheduler:${AWS::Region}:${AWS::AccountId}:schedule/${ScheduleGroupName}/airdesk-*"
+          - Effect: Allow
+            Action: iam:PassRole
+            Resource: !GetAtt SchedulerInvokeRole.Arn
+            Condition:
+              StringEquals: { "iam:PassedToService": scheduler.amazonaws.com }
+
+  AudioBucket:
+    Type: AWS::S3::Bucket
+    Properties:
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+      BucketEncryption:
+        ServerSideEncryptionConfiguration:
+          - ServerSideEncryptionByDefault: { SSEAlgorithm: AES256 }
+      LifecycleConfiguration:
+        Rules:
+          - Id: expire-previews
+            Status: Enabled
+            ExpirationInDays: 30
+
+  BackendAudioPolicy:
+    Type: AWS::IAM::ManagedPolicy
+    Properties:
+      Description: Lets the backend store and sign private audio previews
+      PolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Action: [s3:PutObject, s3:GetObject]
+            Resource: !Sub "${AudioBucket.Arn}/audio/*"
+
+Outputs:
+  WorkerLambdaArn:
+    Value: !GetAtt WorkerFunction.Arn
+    Description: Set as WORKER_LAMBDA_ARN in the backend environment
+  SchedulerRoleArn:
+    Value: !GetAtt SchedulerInvokeRole.Arn
+    Description: Set as SCHEDULER_ROLE_ARN
+  SchedulerDLQArn:
+    Value: !GetAtt WorkerDLQ.Arn
+    Description: Set as SCHEDULER_DLQ_ARN
+  ScheduleGroup:
+    Value: !Ref ScheduleGroupName
+    Description: Set as AWS_SCHEDULE_GROUP
+  AudioBucketName:
+    Value: !Ref AudioBucket
+    Description: Optional - set as AUDIO_S3_BUCKET
+  BackendPolicies:
+    Value: !Join [", ", [!Ref BackendSchedulerPolicy, !Ref BackendAudioPolicy]]
+    Description: Attach these managed policies to the backend's IAM principal
